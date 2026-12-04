@@ -66,6 +66,16 @@ const BlogPost = () => {
                     <Icon icon="mdi:whatsapp" style={{fontSize: '1.2rem', marginRight: '6px'}} /> COTIZAR POR WHATSAPP
                   </a>
                   <Link to="/contacto" className="btn btn-cyan">IR A CONTACTO</Link>
+                  {articulo.instagram_url && (
+                    <a
+                      href={articulo.instagram_url}
+                      className="btn btn-glass"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <Icon icon="mdi:instagram" style={{fontSize: '1.2rem', marginRight: '6px'}} /> VER EN INSTAGRAM
+                    </a>
+                  )}
                 </div>
               </div>
             </article>

@@ -27,7 +27,7 @@ const NewsSection = () => {
             </Link>
           )}
           <div className="news-sidebar">
-            {articulos.slice(1).map((articulo) => (
+            {articulos.slice(1, 4).map((articulo) => (
               <Link
                 to={`/blog/${articulo.slug}`}
                 className="news-side-card"
@@ -44,8 +44,16 @@ const NewsSection = () => {
           </div>
         </div>
 
-        <div className="text-center" style={{marginTop: '35px'}}>
+        <div className="text-center" style={{marginTop: '35px', display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap'}}>
           <Link to="/blog" className="btn btn-cyan">VER TODOS LOS ARTÍCULOS DEL BLOG</Link>
+          <a
+            href="https://www.instagram.com/contabilidadrs/"
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-dark"
+          >
+            SEGUIR EN INSTAGRAM @CONTABILIDADRS
+          </a>
         </div>
       </div>
     </section>

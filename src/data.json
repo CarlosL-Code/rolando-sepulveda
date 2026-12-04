@@ -220,9 +220,40 @@
     {
       "red": "Facebook",
       "url": "https://www.facebook.com/contabilidadrs"
+    },
+    {
+      "red": "Instagram",
+      "url": "https://www.instagram.com/contabilidadrs/"
     }
   ],
   "blog_articulos": [
+    {
+      "slug": "reforma-tributaria-2026-beneficios-pymes",
+      "titulo": "Reforma Tributaria 2026: Conoce los beneficios que la ley pone a tu favor",
+      "meta_title": "Reforma Tributaria 2026: Beneficios para Pymes | Rolando Sepúlveda Temuco",
+      "meta_description": "Conoce los principales beneficios de la Reforma Tributaria 2026 para Pymes en Temuco y Chile: régimen Pro Pyme 14 D N°3, inversión y empleo. ¡Asesórate hoy!",
+      "fecha": "23 de noviembre de 2026",
+      "categoria": "Instagram @contabilidadrs",
+      "tiempo_lectura": "3 min",
+      "imagen": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=1200&q=80",
+      "instagram_url": "https://www.instagram.com/contabilidadrs/",
+      "resumen": "La reforma tributaria incorpora medidas que buscan impulsar la formalización, la inversión y el crecimiento de las Pymes, con nuevos incentivos y alivios tributarios.",
+      "keywords": ["reforma tributaria 2026", "beneficios pymes chile", "pro pyme 14 d3", "contador temuco"],
+      "contenido": [
+        {
+          "subtitulo": "Conocer la ley también es aprovechar sus beneficios",
+          "texto": "La legislación tributaria no solo establece obligaciones. También contempla beneficios, incentivos y mecanismos que pueden favorecer a los contribuyentes y a las pequeñas y medianas empresas. Como profesionales del área contable y tributaria, nuestro compromiso es conocer, analizar y aplicar correctamente las disposiciones legales, buscando siempre las alternativas más favorables que permita la normativa vigente."
+        },
+        {
+          "subtitulo": "Principales beneficios para Pymes y empresas",
+          "texto": "1) Apoyo a las Pymes: Mantiene y fortalece el régimen Pro Pyme (14 D N.° 3), con reglas más simples y estables. 2) Incentivo a la inversión: Nuevos beneficios para la adquisición de activos, innovación y productividad. 3) Formalización del empleo: Incentivos a la contratación y mejora de las condiciones laborales. 4) Desarrollo regional y sostenible: Estímulos para inversiones con impacto en las regiones y en proyectos más sustentables."
+        },
+        {
+          "subtitulo": "¿Qué hacer ahora?",
+          "texto": "Revisa tu situación tributaria y evalúa cómo estos beneficios pueden aplicarse en tu empresa o emprendimiento en Temuco y La Araucanía."
+        }
+      ]
+    },
     {
       "slug": "como-elegir-contador-en-temuco",
       "titulo": "Cómo elegir un contador en Temuco para tu Pyme o empresa",
